@@ -1,0 +1,36 @@
+/* ==========RESET=========== */
+*{
+    border: 0;
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+
+/* :root{
+    --color-text-cream: #F7F1E8;
+    --color-secondary-cream: #E6D2BE;
+    --color-button-burgundy: #4A1515;
+    --color-header: #C9A98B;
+    --color-cold-cream: var(--color-text-cream);
+    --color-background-coffe: #2B0C0C;
+    --color-white: #fff;
+    --color-black: #000;
+    --color-gray: #D9D9D9;
+
+
+    --font-size-h1: 64px;
+    --font-size-h2: 55px;
+    --font-size-h3: 30px;
+    --font-size-h4: 25px;
+    --font-size-h5: 20px;
+    --font-size-h6: 15px;
+
+    --font-size-body: 16px;
+    --font-size-caption: 14px;
+    --font-size-button: 16px bold;
+
+    --font-title: "Cormorant Garamond", sans-serif;
+    --font-body: "Nunito Sans", sans-serif;
+} */
