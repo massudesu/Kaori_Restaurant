@@ -436,4 +436,63 @@ header {
     margin-left: 14px;
 }
 
+/* ==========SOBRE O RESTAURANTE=========== */
+.restaurante {
+    position: relative;
+    max-width: 1230px;
+    margin: 30px auto 0;
+    padding: 62px 52px 52px 68px;
+    border: 1px solid var(--color-vinho);
+    border-radius: 36px;
+}
+
+.restaurante-topo {
+    display: grid;
+    grid-template-columns: 1fr 469px;
+    gap: 40px;
+    align-items: start;
+}
+
+.restaurante h2 {
+    padding-top: 6px;
+    color: var(--color-vinho);
+}
+
+.restaurante-texto p {
+    margin-top: 52px;
+    max-width: 440px;
+    font-family: var(--font-title);
+    font-size: 32px;
+    line-height: 1.18;
+    color: #3d1c16;
+}
+
+.restaurante-principal {
+    width: 469px;
+    height: auto;
+}
+
+.restaurante-galeria {
+    display: flex;
+    justify-content: center;
+    gap: 23px;
+    margin-top: 47px;
+}
+
+.restaurante-galeria img {
+    height: auto;
+    flex: 0 1 auto;
+}
+
+.galho-linha:first-child {
+    right: -28px;
+    top: -26px;
+    width: 291px;
+}
+
+.galho-linha:last-child {
+    left: -28px;
+    bottom: -90px;
+    width: 283px;
+}
 
