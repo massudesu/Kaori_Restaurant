@@ -637,4 +637,99 @@ header {
     margin: 0 auto;
 }
 
+/* ==========RODAPÉ=========== */
+.rodape {
+    position: relative;
+    padding-top: 70px;
+    background-color: var(--color-background-coffe);
+}
 
+.rodape::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 80px;
+}
+
+.rodape-conteudo {
+    display: grid;
+    grid-template-columns: 311px 1fr 280px;
+    align-items: start;
+    padding: 20px 15px 80px 60px;
+    color: var(--color-secondary-cream);
+}
+
+.rodape-marca img {
+    width: 181px;
+    height: auto;
+}
+
+.rodape-marca p {
+    margin-top: 10px;
+    max-width: 170px;
+    font-family: var(--font-title);
+    font-size: 15px;
+    line-height: 1.2;
+}
+
+.redes {
+    display: flex;
+    gap: 28px;
+    margin-top: 28px;
+}
+
+.redes img {
+    width: 24px;
+    height: 24px;
+}
+
+.rodape-horario {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding-top: 10px;
+    font-family: var(--font-title);
+    font-size: 30px;
+    line-height: 1.2;
+}
+
+.rodape-horario>img {
+    width: 240px;
+    flex: none;
+}
+
+.rodape-horario hr {
+    width: 270px;
+    margin: 8px 0;
+    border-top: 1px solid var(--color-secondary-cream);
+}
+
+.rodape-horario p {
+    white-space: nowrap;
+}
+
+.rodape-acesso {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+    font-family: var(--font-title);
+    font-size: 27px;
+}
+
+.rodape-acesso h4 {
+    margin-bottom: 4px;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 34px;
+}
+
+.rodape-acesso a {
+    color: var(--color-text-cream);
+}
+
+.rodape-acesso a:hover {
+    color: var(--color-header);
+}
