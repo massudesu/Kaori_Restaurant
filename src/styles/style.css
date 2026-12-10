@@ -1,4 +1,4 @@
-/* ==========RESET=========== */
+/* ========== resets =========== */
 * {
     border: 0;
     padding: 0;
@@ -24,6 +24,253 @@
     --font-body: "Nunito Sans", Arial, sans-serif;
 }
 
+:root {
+    --bg-deep: #1f0505;
+    --wine-1: #4a0b0b;
+    --wine-2: #2b0606;
+    --gold-1: #fbe7bd;
+    --gold-2: #e3b676;
+    --copper: #b8743a;
+    --cream: #fff3e0;
+    --font-title: "Cormorant Garamond", Georgia, serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--bg-deep);
+}
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ---------- header ---------- */
+.site-header {
+    position: sticky;
+    z-index: 100;
+    background: linear-gradient(180deg, var(--wine-1), var(--wine-2));
+    border-top: 1px solid rgba(190, 50, 60, .35);
+    box-shadow: 0 22px 40px rgba(0, 0, 0, .5);
+    margin-top: 0;
+}
+
+.site-header::before {
+    
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: url("../assets/images/seigaiha.svg") 0 0 / 60px 30px;
+    opacity: .32;
+    -webkit-mask-image: linear-gradient(90deg, #000, transparent 28%, transparent 72%, #000);
+    mask-image: linear-gradient(90deg, #000, transparent 28%, transparent 72%, #000);
+}
+
+.header-inner {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    max-width: 1440px;
+    margin: 0 auto;
+    min-height: 195px;
+    padding: 0 clamp(1rem, 3vw, 2.5rem) 34px;
+}
+
+/* ---------- navegação ---------- */
+.nav ul {
+    display: flex;
+    align-items: center;
+    gap: clamp(1.5rem, 3.4vw, 3.4rem);
+}
+
+.nav-left {
+    justify-self: end;
+    padding-right: clamp(1rem, 3vw, 3.2rem);
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    padding-left: clamp(1rem, 3vw, 3.2rem);
+}
+
+.nav-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: .55rem;
+    font: 500 1.6rem/1 var(--font-title);
+    color: var(--cream);
+    background: none;
+    border: 0;
+    padding: .5rem 0;
+    cursor: pointer;
+    transition: color .25s;
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    left: -10%;
+    right: -10%;
+    bottom: -4px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--gold-2), transparent);
+    box-shadow: 0 0 8px rgba(227, 182, 118, .7);
+    transform: scaleX(0);
+    transition: transform .3s;
+}
+
+.nav-link:hover, .nav-link.is-active {
+    color: var(--gold-2);
+}
+
+.nav-link:hover::after, .nav-link.is-active::after {
+    transform: scaleX(1);
+}
+
+.nav-link:focus-visible, .btn-reserve:focus-visible, .brand:focus-visible {
+    outline: 2px solid var(--gold-2);
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+/* ---------- logo ---------- */
+.brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--gold-1);
+}
+
+/* compensa o letter-spacing final */
+
+/* ---------- botão reservar ---------- */
+.btn-reserve {
+    display: inline-flex;
+    align-items: center;
+    gap: .9rem;
+    white-space: nowrap;
+    padding: .85rem 1.7rem;
+    border-radius: 999px;
+    border: 2px solid transparent;
+    background:
+        linear-gradient(var(--wine-2), var(--wine-2)) padding-box,
+        linear-gradient(90deg, var(--copper), var(--gold-1) 50%, var(--copper)) border-box;
+    font: 600 1.3rem var(--font-title);
+    color: var(--cream);
+    box-shadow: 0 0 18px rgba(227, 182, 118, .12);
+    transition: box-shadow .25s, color .25s;
+}
+
+.btn-reserve:hover {
+    color: var(--gold-1);
+    box-shadow: 0 0 22px rgba(227, 182, 118, .4);
+}
+
+.btn-reserve img {
+    width: 28px;
+    height: 28px;
+}
+
+/* ---------- linha dourada inferior ---------- */
+.header-line {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -2px;
+    display: flex;
+    align-items: flex-start;
+    z-index: 2;
+}
+
+.header-line i {
+    flex: 1;
+    height: 2px;
+    margin-top: 4px;
+    background:
+        radial-gradient(ellipse 60px 2px at 30% 50%, #fff4d6, transparent),
+        radial-gradient(ellipse 60px 2px at 70% 50%, #fff4d6, transparent),
+        linear-gradient(90deg, var(--copper), var(--gold-2) 50%, var(--copper));
+    box-shadow: 0 0 10px rgba(227, 182, 118, .45);
+}
+
+.header-line img {
+    width: 150px;
+    height: auto;
+    margin: 0 -2px;
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, .6));
+}
+
+/* ---------- decoração ---------- */
+.deco {
+    position: absolute;
+    pointer-events: none;
+    z-index: -1;
+    user-select: none;
+}
+
+.deco-branch {
+    top: 0;
+    left: 0;
+    width: clamp(200px, 22vw, 300px);
+}
+
+.deco-petal {
+    width: 22px;
+}
+
+.p1 {
+    top: 22%;
+    left: 20%;
+    transform: rotate(40deg);
+    opacity: .8;
+}
+
+.p2 {
+    top: 66%;
+    left: 9%;
+    transform: rotate(-30deg);
+    opacity: .9;
+}
+
+.p3 {
+    top: 80%;
+    left: 14%;
+    transform: rotate(70deg);
+    width: 18px;
+    opacity: .8;
+}
+
+.p4 {
+    top: 3%;
+    right: 10%;
+    transform: rotate(-20deg);
+    width: 34px;
+    opacity: .85;
+}
+
+.p5 {
+    top: 74%;
+    right: 4%;
+    transform: rotate(35deg);
+    width: 30px;
+    opacity: .8;
+}
+
 html {
     scroll-behavior: smooth;
 }
@@ -47,67 +294,16 @@ h2 {
     color: var(--color-black);
 }
 
-/* elementos que o HTML usa como tag própria */
-cap,
-text {
+
+cap, text {
     display: block;
 }
 
-/* ==========HEADER=========== */
-header {
-    background: var(--color-background-coffe);
-    height: 108px;
-    display: grid;
-    grid-template-columns: 1fr auto 1fr;
-    align-items: center;
-    padding: 0 36px 0 63px;
-    position: sticky;
-    top: 0;
-    z-index: 100;
-}
 
-.header-esquerda {
-    display: contents;
-}
 
-.logo img {
-    height: 104px;
-    width: 181px;
-}
 
-.nav {
-    display: flex;
-    gap: 21px;
-    justify-self: center;
-}
 
-.nav a {
-    font-family: var(--font-title);
-    font-size: 24px;
-    color: var(--color-header);
-}
-
-.nav a:hover {
-    color: var(--color-cold-cream);
-}
-
-.btn-reservar {
-    justify-self: end;
-    font-family: var(--font-body);
-    font-size: 16px;
-    font-weight: 700;
-    color: var(--color-header);
-    padding: 8px 30px;
-    border: 1px solid var(--color-header);
-    border-radius: 999px;
-    background: var(--color-button-burgundy);
-}
-
-.btn-reservar:hover {
-    background: #702329;
-}
-
-/* ==========HERO=========== */
+/* ========== hero =========== */
 .hero {
     background: url("../assets/images/img-hero.svg") center / cover no-repeat;
     height: 550px;
@@ -116,8 +312,7 @@ header {
     padding: 0 50px 68px;
 }
 
-.hero-conteudo h1,
-.hero-conteudo p {
+.hero-content h1, .hero-content p {
     margin-left: 13px;
 }
 
@@ -140,7 +335,7 @@ header {
     text-shadow: 0 2px 14px rgba(0, 0, 0, .4);
 }
 
-.btn-cardapio {
+.btn-menu {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -155,16 +350,16 @@ header {
     border-radius: 999px;
 }
 
-.btn-cardapio::after {
-    content: "\2192";
+.btn-menu::after {
+    content: "→";
     font-size: 28px;
 }
 
-.btn-cardapio:hover {
+.btn-menu:hover {
     background: #702329;
 }
 
-/* ==========UTILS=========== */
+/* ========== utils =========== */
 .utils {
     position: relative;
     padding: 63px 0 70px;
@@ -222,7 +417,7 @@ header {
     background: #000;
 }
 
-/* ==========TÍTULO COM SETAS=========== */
+/* ========== title-arrows =========== */
 .eyebrow {
     display: flex;
     align-items: center;
@@ -236,14 +431,14 @@ header {
     font-size: 26px;
 }
 
-.seta {
+.arrow {
     position: relative;
     width: 72px;
     height: 3px;
     background: var(--color-vinho);
 }
 
-.seta::after {
+.arrow::after {
     content: "";
     position: absolute;
     top: -6.5px;
@@ -252,28 +447,28 @@ header {
     border-width: 8px 0;
 }
 
-.seta-dir::after {
+.arrow-rig::after {
     right: 0;
     border-left: 16px solid var(--color-vinho);
 }
 
-.seta-esq::after {
+.arrow-lef::after {
     left: 0;
     border-right: 16px solid var(--color-vinho);
 }
 
-/* galhos decorativos (imagens soltas, sempre absolutas) */
-.galho {
+
+.twig {
     position: absolute;
     pointer-events: none;
 }
 
-.galho img {
+.twig img {
     width: 100%;
     height: auto;
 }
 
-/* ==========MENU=========== */
+/* ========== menu =========== */
 .menu {
     position: relative;
     padding: 0 0 80px;
@@ -284,7 +479,7 @@ header {
     margin: 22px 0 84px;
 }
 
-.pratos {
+.dishes {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 18px 25px;
@@ -293,39 +488,39 @@ header {
     text-align: left;
 }
 
-.prato-card img {
+.dishes-card img {
     width: 100%;
     height: auto;
 }
 
-.prato-card cap {
+.dishes-card cap {
     margin-top: 20px;
     font-family: var(--font-body);
     font-size: 16px;
     color: #000;
 }
 
-.titulo-galhos {
+.tittle-twig {
     position: relative;
     margin: 120px 0 48px;
 }
 
-.titulo-galhos .galho {
+.tittle-twig .twig {
     top: -58px;
     width: 250px;
 }
 
-.galho-esq {
+.twig-lef {
     left: 0;
 }
 
-.galho-dir {
+.twig-rig {
     right: 0;
     transform: scaleX(-1);
 }
 
-/* ==========SOBRE NÓS=========== */
-.sobre {
+/* ========== about =========== */
+.about {
     position: relative;
     max-width: 1280px;
     height: 530px;
@@ -333,7 +528,7 @@ header {
     padding-top: 14px;
 }
 
-.sobre-grid {
+.about-grid {
     margin-left: 734px;
     width: 496px;
     padding-top: 92px;
@@ -343,7 +538,7 @@ header {
     position: static;
 }
 
-.chefs-circulo {
+.chefs-circle {
     position: absolute;
     left: 16px;
     bottom: 0;
@@ -353,7 +548,7 @@ header {
     border-radius: 50% 50% 0 0 / 100% 100% 0 0;
 }
 
-.chefs-foto {
+.chefs-photo {
     position: absolute;
     left: 52px;
     bottom: 0;
@@ -362,7 +557,7 @@ header {
     z-index: 2;
 }
 
-.chefs-estrela {
+.chefs-star {
     position: absolute;
     left: 388px;
     top: 37px;
@@ -370,33 +565,33 @@ header {
     z-index: 1;
 }
 
-.galho-chef {
+.twig-chef {
     left: 0;
     top: -74px;
     width: 224px;
 }
 
-.galho-cream {
+.twig-cream {
     right: -30px;
     top: -50px;
     width: 208px;
     transform: rotate(-35deg);
 }
 
-.galho-vinho {
+.twig-wine {
     left: 490px;
     bottom: -20px;
     width: 288px;
     z-index: 3;
 }
 
-.depoimento h2 {
+.evidence h2 {
     font-size: 56px;
     line-height: 1.2;
     color: var(--color-vinho);
 }
 
-.depoimento text {
+.evidence text {
     margin-top: 20px;
     font-family: var(--font-body);
     font-size: 16px;
@@ -420,24 +615,24 @@ header {
     flex: none;
 }
 
-.nota {
+.note {
     display: flex;
     align-items: center;
     gap: 8px;
     margin-top: 6px;
 }
 
-.nota img {
+.note img {
     width: 22px;
     height: 23px;
 }
 
-.nota span {
+.note span {
     margin-left: 14px;
 }
 
-/* ==========SOBRE O RESTAURANTE=========== */
-.restaurante {
+/* ========== about restaurant =========== */
+.restaurant {
     position: relative;
     max-width: 1230px;
     margin: 30px auto 0;
@@ -446,19 +641,19 @@ header {
     border-radius: 36px;
 }
 
-.restaurante-topo {
+.restaurant-top {
     display: grid;
     grid-template-columns: 1fr 469px;
     gap: 40px;
     align-items: start;
 }
 
-.restaurante h2 {
+.restaurant h2 {
     padding-top: 6px;
     color: var(--color-vinho);
 }
 
-.restaurante-texto p {
+.restaurant-text p {
     margin-top: 52px;
     max-width: 440px;
     font-family: var(--font-title);
@@ -467,37 +662,37 @@ header {
     color: #3d1c16;
 }
 
-.restaurante-principal {
+.restaurant-main {
     width: 469px;
     height: auto;
 }
 
-.restaurante-galeria {
+.restaurant-galery {
     display: flex;
     justify-content: center;
     gap: 23px;
     margin-top: 47px;
 }
 
-.restaurante-galeria img {
+.restaurant-galery img {
     height: auto;
     flex: 0 1 auto;
 }
 
-.galho-linha:first-child {
+.twig-line:first-child {
     right: -28px;
     top: -26px;
     width: 291px;
 }
 
-.galho-linha:last-child {
+.twig-line:last-child {
     left: -28px;
     bottom: -90px;
     width: 283px;
 }
 
-/* ==========RESERVAR=========== */
-.reservar {
+/* ========== reserv =========== */
+.reserve {
     display: grid;
     grid-template-columns: 524px 1fr;
     max-width: 1194px;
@@ -508,13 +703,13 @@ header {
     background: var(--color-secondary-cream);
 }
 
-.reservar-foto {
+.reserve-photo {
     width: 524px;
     height: 295px;
     object-fit: cover;
 }
 
-.reservar-conteudo {
+.reservt-content {
     position: relative;
     display: flex;
     flex-direction: column;
@@ -523,12 +718,12 @@ header {
     color: var(--color-vinho);
 }
 
-.reservar-etiqueta {
+.reservt-label {
     font-size: 16px;
     color: #000;
 }
 
-.reservar h3 {
+.reservt-content h3 {
     margin-top: 10px;
     width: 270px;
     font-family: var(--font-title);
@@ -537,7 +732,7 @@ header {
     line-height: 1.15;
 }
 
-.reservar-texto {
+.reserve-text {
     margin-top: 10px;
     max-width: 335px;
     font-size: 15px;
@@ -545,7 +740,7 @@ header {
     color: #000;
 }
 
-.reservar-flor {
+.reserve-flower {
     position: absolute;
     right: -22px;
     top: 68px;
@@ -553,7 +748,7 @@ header {
     height: auto;
 }
 
-.reservar-rodape {
+.reserve-footer {
     position: relative;
     z-index: 1;
     display: flex;
@@ -592,8 +787,8 @@ header {
     background: #702329;
 }
 
-/* ==========ESTATÍSTICAS=========== */
-.estatisticas {
+/* ========== statistics =========== */
+.statistics {
     display: flex;
     justify-content: space-between;
     max-width: 1200px;
@@ -637,14 +832,14 @@ header {
     margin: 0 auto;
 }
 
-/* ==========RODAPÉ=========== */
-.rodape {
+/* ========== footer =========== */
+.footer {
     position: relative;
     padding-top: 70px;
     background-color: var(--color-background-coffe);
 }
 
-.rodape::before {
+.footer::before {
     content: "";
     position: absolute;
     top: 0;
@@ -653,7 +848,7 @@ header {
     height: 80px;
 }
 
-.rodape-conteudo {
+.footer-content {
     display: grid;
     grid-template-columns: 311px 1fr 280px;
     align-items: start;
@@ -661,12 +856,12 @@ header {
     color: var(--color-secondary-cream);
 }
 
-.rodape-marca img {
+.footer-mark img {
     width: 181px;
     height: auto;
 }
 
-.rodape-marca p {
+.footer-mark p {
     margin-top: 10px;
     max-width: 170px;
     font-family: var(--font-title);
@@ -674,18 +869,18 @@ header {
     line-height: 1.2;
 }
 
-.redes {
+.social-media {
     display: flex;
     gap: 28px;
     margin-top: 28px;
 }
 
-.redes img {
+.social-media img {
     width: 24px;
     height: 24px;
 }
 
-.rodape-horario {
+.footer-hour {
     display: flex;
     align-items: center;
     gap: 14px;
@@ -695,22 +890,22 @@ header {
     line-height: 1.2;
 }
 
-.rodape-horario>img {
+.footer-hour>img {
     width: 240px;
     flex: none;
 }
 
-.rodape-horario hr {
+.footer-hour hr {
     width: 270px;
     margin: 8px 0;
     border-top: 1px solid var(--color-secondary-cream);
 }
 
-.rodape-horario p {
+.footer-hour p {
     white-space: nowrap;
 }
 
-.rodape-acesso {
+.footer-acess {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -719,17 +914,17 @@ header {
     font-size: 27px;
 }
 
-.rodape-acesso h4 {
+.footer-acess h4 {
     margin-bottom: 4px;
     font-style: italic;
     font-weight: 400;
     font-size: 34px;
 }
 
-.rodape-acesso a {
+.footer-acess a {
     color: var(--color-text-cream);
 }
 
-.rodape-acesso a:hover {
+.footer-acess a:hover {
     color: var(--color-header);
 }

@@ -9,32 +9,54 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Playball&family=Shippori+Mincho:wght@500&display=swap"
         rel="stylesheet">
 </head>
 
 <body>
 
-    <header>
-        <div class="header-esquerda">
-            <a class="logo" href="#" aria-label="Kaori Restaurante">
-                <img src="./src/assets/images/LOGO.svg" alt="Kaori Restaurante">
-            </a>
-            <nav class="nav" aria-label="Principal">
-                <a href="#inicio">Inicio</a>
-                <a href="#menu">Menu</a>
-                <a href="#sobre">Sobre</a>
-                <a href="#reservar">Reservar</a>
+    <header class="site-header" id="site-header">
+        <img class="deco deco-branch" src="./src/assets/images/sakura-branch.svg" alt="">
+        <img class="deco deco-petal p1" src="./src/assets/images/petal.svg" alt="">
+        <img class="deco deco-petal p2" src="./src/assets/images/petal.svg" alt="">
+        <img class="deco deco-petal p3" src="./src/assets/images/petal.svg" alt="">
+        <img class="deco deco-petal p4" src="./src/assets/images/petal.svg" alt="">
+        <img class="deco deco-petal p5" src="./src/assets/images/petal.svg" alt="">
+
+        <div class="header-inner">
+            <nav class="nav nav-left" id="nav-left" aria-label="Principal">
+                <ul>
+                    <li><a class="nav-link is-active" href="#home" aria-current="page">Início</a></li>
+                    <li> <a class="nav-link nav-link-btn" href="#menu" aria-current="page">Menu</a></li>
+                </ul>
             </nav>
+
+            <a class="brand" href="#home" aria-label="Kaori Restaurante – página inicial">
+                <img class="logo" src="src/assets/images/LOGO.svg" alt="">
+            </a>
+
+            <div class="nav nav-right" id="nav-right">
+                <ul>
+                    <li><a class="nav-link" href="#about" aria-current="page">Chefs</a></li>
+                    <li><a class="nav-link" href="#reserve" aria-current="page">Reservar</a></li>
+                </ul>
+                <a class="btn-reserve" href="#reserve">
+                    <img src="src/assets/images/icon-calendar.svg" alt="" width="30" height="30">
+                    Reservar Mesa
+                </a>
+            </div>
         </div>
-        <a class="btn-reservar" href="#reservar">Reservar</a>
+
+        <div class="header-line" aria-hidden="true">
+            <i></i><img src="src/assets/images/ornament.svg" alt=""><i></i>
+        </div>
     </header>
     <!-- <main> -->
-    <section class="hero" id="inicio">
-        <div class="hero-conteudo">
+    <section class="hero" id="home">
+        <div class="hero-content">
             <h1>Uma experiência<br>Aromatica e saborosa</h1>
             <p>Sabores especiais com ingredientes selecionados</p>
-            <a class="btn-cardapio" href="#menu">
+            <a class="btn-menu" href="#menu">
                 Confira nosso cardápio
             </a>
         </div>
@@ -63,91 +85,90 @@
     </section>
 
     <section class="menu" id="menu">
-        <div class="eyebrow"><span class="seta seta-dir"></span>
-            <p>Nosso menu</p><span class="seta seta-esq"></span>
+        <div class="eyebrow"><span class="arrow arrow-rig"></span>
+            <p>Nosso menu</p><span class="arrow arrow-lef"></span>
         </div>
         <h2>Favorito dos Chefs</h2>
-        <div class="pratos pratos-favoritos">
-            <div class="prato-card">
+        <div class="dishes dishes-fav">
+            <div class="dishes-card">
                 <img src="./src/assets/images/file-migon.svg" alt="Filé-mignon com purê e legumes" loading="lazy">
                 <cap>Filé-mignon com purê e legumes.</cap>
             </div>
-            <div class="prato-card">
+            <div class="dishes-card">
                 <img src="./src/assets/images/macarrao.svg" alt="Massa cremosa com parmesão" loading="lazy">
                 <cap>Massa cremosa com parmesão.</cap>
             </div>
-            <div class="prato-card">
+            <div class="dishes-card">
                 <img src="./src/assets/images/salmon.svg" alt="Salmão grelhado com risoto" loading="lazy">
                 <cap>Salmão grelhado com risoto.</cap>
             </div>
-            <div class="prato-card">
+            <div class="dishes-card">
                 <img src="./src/assets/images/petit.svg" alt="Petit gâteau com sorvete" loading="lazy">
                 <cap>Petit gâteau com sorvete de baunilha.</cap>
             </div>
         </div>
-        <div class="titulo-galhos">
-            <div class="galho galho-esq" aria-hidden="true">
-                <img src="./src/assets/images/flower-right.svg"/>
+        <div class="tittle-twig">
+            <div class="twig twig-lef" aria-hidden="true">
+                <img src="./src/assets/images/flower-right.svg" />
             </div>
             <h2>Menu completo</h2>
-            <div class="galho galho-dir" aria-hidden="true">
-                <img src="./src/assets/images/flower-right.svg"/>
+            <div class="twig twig-rig" aria-hidden="true">
+                <img src="./src/assets/images/flower-right.svg" />
             </div>
         </div>
-        <div class="pratos pratos-completo">
-            <div class="prato-card"><img src="./src/assets/images/cordeiro.svg" alt="Carré de cordeiro">
+        <div class="dishes dishes-complet">
+            <div class="dishes-card"><img src="./src/assets/images/cordeiro.svg" alt="Carré de cordeiro">
                 <cap>Carré de cordeiro</cap>
             </div>
-            <div class="prato-card"><img src="./src/assets/images/cogumelo.svg" alt="Risoto de cogumelos"
+            <div class="dishes-card"><img src="./src/assets/images/cogumelo.svg" alt="Risoto de cogumelos"
                     loading="lazy">
                 <cap>Risoto de cogumelos</cap>
             </div>
-            <div class="prato-card"><img src="./src/assets/images/camarao.svg" alt="Camarões grelhados"
-                    loading="lazy">
+            <div class="dishes-card"><img src="./src/assets/images/camarao.svg" alt="Camarões grelhados" loading="lazy">
                 <cap>Camarões grelhados</cap>
             </div>
-            <div class="prato-card"><img src="./src/assets/images/trufa.svg" alt="Massa com trufas" loading="lazy">
+            <div class="dishes-card"><img src="./src/assets/images/trufa.svg" alt="Massa com trufas" loading="lazy">
                 <cap>Massa com trufas</cap>
             </div>
-            <div class="prato-card"><img src="./src/assets/images/file-migon-batata.svg" alt="Filé-mignon com batatas"
+            <div class="dishes-card"><img src="./src/assets/images/file-migon-batata.svg" alt="Filé-mignon com batatas"
                     loading="lazy">
                 <cap>Filé-mignon com batatas</cap>
             </div>
-            <div class="prato-card"><img src="./src/assets/images/salada.svg" alt="Salada de burrata"
-                    loading="lazy">
+            <div class="dishes-card"><img src="./src/assets/images/salada.svg" alt="Salada de burrata" loading="lazy">
                 <cap>Salada de burrata</cap>
             </div>
-            <div class="prato-card"><img src="./src/assets/images/salmon-aspargo.svg" alt="Salmão com purê" loading="lazy">
+            <div class="dishes-card"><img src="./src/assets/images/salmon-aspargo.svg" alt="Salmão com purê"
+                    loading="lazy">
                 <cap>Salmão com purê</cap>
             </div>
-            <div class="prato-card"><img src="./src/assets/images/gateau.svg" alt="Bolo de chocolate" loading="lazy">
+            <div class="dishes-card"><img src="./src/assets/images/gateau.svg" alt="Bolo de chocolate" loading="lazy">
                 <cap>Bolo de chocolate</cap>
             </div>
         </div>
     </section>
 
-    <section class="sobre" id="sobre">
-        <div class="eyebrow"><span class="seta seta-dir"></span>
-            <p>Sobre nós</p><span class="seta seta-esq"></span>
+    <section class="about" id="about">
+        <div class="eyebrow"><span class="arrow arrow-rig"></span>
+            <p>Sobre nós</p><span class="arrow arrow-lef"></span>
         </div>
-        <div class="sobre-grid">
+        <div class="about-grid">
             <div class="chefs">
 
-                <div class="galho galho-chef" aria-hidden="true">
+                <div class="twig twig-chef" aria-hidden="true">
                     <img src="./src/assets/images/flower-chefs.svg">
                 </div>
 
-                <div class="galho galho-cream" aria-hidden="true">
+                <div class="twig twig-cream" aria-hidden="true">
                     <img src="./src/assets/images/flower-chef-cream.svg">
                 </div>
-                <div class="chefs-circulo"></div>
-                <img class="chefs-foto" src="./src/assets/images/chefs.svg" alt="Equipe de chefs e atendente do Kaori">
-                <img class="chefs-estrela" src="./src/assets/images/star.svg" alt="">
-                <div class="galho galho-vinho" aria-hidden="true">
+                <div class="chefs-circle"></div>
+                <img class="chefs-photo" src="./src/assets/images/chefs.svg" alt="Equipe de chefs e atendente do Kaori">
+                <img class="chefs-star" src="./src/assets/images/star.svg" alt="">
+                <div class="twig twig-wine" aria-hidden="true">
                     <img src="src/assets/images/flower-chef-wine.svg" />
                 </div>
             </div>
-            <div class="depoimento">
+            <div class="evidence">
                 <h2>O que os clientes falam sobre eles</h2>
                 <text>“Uma experiência simplesmente inesquecível! Os chefs demonstram um talento extraordinário,
                     preparando cada prato com dedicação, criatividade e muito carinho. Além dos sabores surpreendentes,
@@ -157,61 +178,62 @@
                     <img src="./src/assets/images/clients.svg" alt="Clientes do Kaori">
                     <div>
                         <p>Feedback dos clientes</p>
-                        <p class="nota">
+                        <p class="note">
                             <img src="./src/assets/images/stars-feedback.svg">
-                            <b>4.9</b><span>(12.9k comentarios)</span></p>
+                            <b>4.9</b><span>(12.9k comentarios)</span>
+                        </p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="restaurante">
-        <div class="galho galho-linha" aria-hidden="true">
+    <section class="restaurant">
+        <div class="twig twig-line" aria-hidden="true">
             <img src="./src/assets/images/flower-up.svg" alt="">
         </div>
-        <div class="restaurante-topo">
-            <div class="restaurante-texto">
+        <div class="restaurant-top">
+            <div class="restaurant-text">
                 <h2>Sobre o Restaurante</h2>
                 <p>Cada detalhe foi pensado para proporcionar uma experiência gastronômica única, unindo conforto,
                     elegância e sabores especiais.</p>
             </div>
-            <img class="restaurante-principal" src="./src/assets/images/img-restautant-principal.svg"
+            <img class="restaurant-main" src="./src/assets/images/img-restautant-principal.svg"
                 alt="Salão principal do restaurante">
         </div>
-        <div class="restaurante-galeria">
+        <div class="restaurant-galery">
             <img src="./src/assets/images/img-restautant1.svg" alt="Bar com bancada de mármore">
             <img src="./src/assets/images/img-restautant2.svg" alt="Mesa posta ao lado do sofá vinho">
             <img src="./src/assets/images/img-restautant3.svg" alt="Adega e árvore no salão">
         </div>
-        <div class="galho galho-linha" aria-hidden="true">
+        <div class="twig twig-line" aria-hidden="true">
             <img src="./src/assets/images/flower-down.svg" alt="">
         </div>
     </section>
 
-    <section class="reservar" id="reservar">
-        <img class="reservar-foto" src="./src/assets/images/fachada.svg" alt="Fachada do restaurante Kaori à noite">
-        <div class="reservar-conteudo">
-            <p class="reservar-etiqueta">Reserve agora</p>
+    <section class="reserve" id="reservar">
+        <img class="reserve-photo" src="./src/assets/images/fachada.svg" alt="Fachada do restaurante Kaori à noite">
+        <div class="reservt-content">
+            <p class="reservt-label">Reserve agora</p>
             <h3>O aroma que convida o sabor que fica</h3>
-            <p class="reservar-texto">Garanta o seu lugar e desfrute de uma gastronomia autoral, preparada com
+            <p class="reserve-text">Garanta o seu lugar e desfrute de uma gastronomia autoral, preparada com
                 ingredientes selecionados e atendimento impecável.</p>
-            <img class="reservar-flor" src="./src/assets/images/buque.svg">
-            <div class="reservar-rodape">
+            <img class="reserve-flower" src="./src/assets/images/buque.svg">
+            <div class="reserve-footer">
                 <div class="perks">
                     <span class="perk">
                         <img src="./src/assets/images/exclusive.svg" alt=""> Pratos exclusivos</span>
                     <span class="perk">
-                            <img src="./src/assets/images/vip.svg" alt="">Atendimento exclusivo</span>
+                        <img src="./src/assets/images/vip.svg" alt="">Atendimento exclusivo</span>
                     <span class="perk">
                         <img src="./src/assets/images/confirm.svg" alt="">Reserva fácil</span>
                 </div>
-                <a class="btn-reservar-banner" href="#reservar">Reservar</a>
+                <a class="btn-reservar-banner" href="#reserve">Reservar</a>
             </div>
         </div>
     </section>
 
-    <section class="estatisticas" aria-label="Números do Kaori">
+    <section class="statistics" aria-label="Números do Kaori">
         <div class="stat">
             <img src="./src/assets/images/hat.svg">
             <div><strong>5</strong>
@@ -220,7 +242,7 @@
         </div>
         <div class="stat">
             <img src="./src/assets/images/userssss.svg" alt="">
-            
+
             <div><strong>10</strong>
                 <p>Mil clientes habituais</p>
             </div>
@@ -243,12 +265,12 @@
         <img src="./src/assets/images/div-footer.svg">
     </div>
 
-    <footer class="rodape">
-        <div class="rodape-conteudo">
-            <div class="rodape-marca">
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-mark">
                 <img src="./src/assets/images/LOGO.svg" alt="Kaori Restaurante">
                 <p>Onde cada aroma conta uma história e cada prato é uma experiência.</p>
-                <div class="redes">
+                <div class="social-media">
                     <a href="#" aria-label="WhatsApp">
                         <img src="./src/assets/images/whatsapp.svg" alt="">
                     </a>
@@ -260,7 +282,7 @@
                     </a>
                 </div>
             </div>
-            <div class="rodape-horario">
+            <div class="footer-hour">
                 <img src="./src/assets/images/LOGO.svg" alt="">
                 <div>
                     <p>Aberto<br>Seg a Qui e Domingo<br>das 11h as 22h</p>
@@ -268,12 +290,12 @@
                     <p>Sabados e Feriados<br>das 14h as 21h</p>
                 </div>
             </div>
-            <nav class="rodape-acesso" aria-label="Acesso rápido">
+            <nav class="footer-acess" aria-label="Acesso rápido">
                 <h4>Acesso rapido</h4>
-                <a href="#inicio">Inicio</a>
+                <a href="#home">Início</a>
                 <a href="#menu">Menu</a>
-                <a href="#sobre">Chefs</a>
-                <a href="#reservar">Reservar</a>
+                <a href="#about">Chefs</a>
+                <a href="#reserve">Reservar</a>
             </nav>
         </div>
     </footer>
