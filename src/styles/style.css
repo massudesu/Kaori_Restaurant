@@ -413,12 +413,12 @@ a:focus-visible, button:focus-visible {
     border-width: 0.5vw 0;
 }
 
-.arrow-rig::after {
+.arrow-right::after {
     right: 0;
     border-left: 1vw solid var(--color-vinho);
 }
 
-.arrow-lef::after {
+.arrow-left::after {
     left: 0;
     border-right: 1vw solid var(--color-vinho);
 }
@@ -467,21 +467,21 @@ a:focus-visible, button:focus-visible {
     color: var(--color-black);
 }
 
-.tittle-twig {
+.title-twig {
     position: relative;
     margin: 7.5vw 0 3vw;
 }
 
-.tittle-twig .twig {
+.title-twig .twig {
     top: -4.531vw;
     width: 15.625vw;
 }
 
-.twig-lef {
+.twig-left {
     left: 0;
 }
 
-.twig-rig {
+.twig-right {
     right: 0;
     transform: scaleX(-1);
 }
@@ -639,14 +639,14 @@ a:focus-visible, button:focus-visible {
     border-radius: 1.562vw;
 }
 
-.restaurant-galery {
+.restaurant-gallery {
     display: flex;
     justify-content: center;
     gap: 1.438vw;
     margin-top: 2.938vw;
 }
 
-.restaurant-galery img {
+.restaurant-gallery img {
     width: 21.953vw;
     height: auto;
     flex: 0 1 auto;
@@ -685,7 +685,7 @@ a:focus-visible, button:focus-visible {
     object-fit: cover;
 }
 
-.reservt-content {
+.reserve-content {
     position: relative;
     display: flex;
     flex-direction: column;
@@ -694,12 +694,12 @@ a:focus-visible, button:focus-visible {
     color: var(--color-vinho);
 }
 
-.reservt-label {
+.reserve-label {
     font-size: var(--font-size-caption);
     color: var(--color-black);
 }
 
-.reservt-content h3 {
+.reserve-content h3 {
     margin-top: 0.625vw;
     width: 16.875vw;
     font-family: var(--font-title);
@@ -752,7 +752,7 @@ a:focus-visible, button:focus-visible {
     color: var(--color-vinho);
 }
 
-.btn-reservar-banner {
+.btn-reserve-banner {
     padding: 0 2.375vw;
     height: 2.688vw;
     display: flex;
@@ -764,7 +764,7 @@ a:focus-visible, button:focus-visible {
     font-size: var(--font-size-button-md);
 }
 
-.btn-reservar-banner:hover {
+.btn-reserve-banner:hover {
     background: var(--color-hover-burgundy);
 }
 
