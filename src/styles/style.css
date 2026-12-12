@@ -1,6 +1,36 @@
 @import url(./global.css);
 @import url(./reset.css);
 
+/* ---------- base ---------- */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: var(--header-height);
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--color-text-cream);
+    font-family: var(--font-body);
+    overflow-x: hidden;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+h2 {
+    font-family: var(--font-title);
+    font-weight: 400;
+    font-size: var(--font-size-h2);
+    line-height: 1.15;
+    color: var(--color-black);
+}
+
+cap, text {
+    display: block;
+}
+
 /* ---------- header ---------- */
 .site-header {
     position: fixed;
@@ -233,39 +263,6 @@ a:focus-visible, button:focus-visible {
     width: 2.344vw;
     opacity: .8;
 }
-
-html {
-    scroll-behavior: smooth;
-    scroll-padding-top: var(--header-height);
-}
-
-body {
-    background-color: var(--color-text-cream);
-    font-family: var(--font-body);
-    overflow-x: hidden;
-}
-
-img {
-    display: block;
-    max-width: 100%;
-}
-
-h2 {
-    font-family: var(--font-title);
-    font-weight: 400;
-    font-size: var(--font-size-h2);
-    line-height: 1.15;
-    color: var(--color-black);
-}
-
-
-cap, text {
-    display: block;
-}
-
-
-
-
 
 /* ========== hero =========== */
 .hero {
