@@ -307,7 +307,7 @@ a:focus-visible, button:focus-visible {
     font-family: var(--font-body);
     font-size: var(--font-size-button-lg);
     color: var(--color-secondary-cream);
-    background: var(--color-button-burgundy);
+    background: var(--color-burgundy);
     border-radius: var(--radius-pill);
 }
 
@@ -363,14 +363,14 @@ a:focus-visible, button:focus-visible {
 .utils-card i, .utils-card svg {
     font-size: 4.062vw;
     line-height: 1;
-    color: var(--color-vinho);
+    color: var(--color-burgundy);
 }
 
 .utils-card p {
     font-family: var(--font-title);
     font-size: var(--font-size-h4);
     line-height: 1.1;
-    color: var(--color-vinho);
+    color: var(--color-burgundy);
 }
 
 .utils-card:not(:last-child)::after {
@@ -389,7 +389,7 @@ a:focus-visible, button:focus-visible {
     align-items: center;
     justify-content: center;
     gap: 0.75vw;
-    color: var(--color-vinho);
+    color: var(--color-burgundy);
 }
 
 .eyebrow p {
@@ -401,7 +401,7 @@ a:focus-visible, button:focus-visible {
     position: relative;
     width: 4.5vw;
     height: 3px;
-    background: var(--color-vinho);
+    background: var(--color-burgundy);
 }
 
 .arrow::after {
@@ -415,12 +415,12 @@ a:focus-visible, button:focus-visible {
 
 .arrow-right::after {
     right: 0;
-    border-left: 1vw solid var(--color-vinho);
+    border-left: 1vw solid var(--color-burgundy);
 }
 
 .arrow-left::after {
     left: 0;
-    border-right: 1vw solid var(--color-vinho);
+    border-right: 1vw solid var(--color-burgundy);
 }
 
 
@@ -511,7 +511,7 @@ a:focus-visible, button:focus-visible {
     bottom: 0;
     width: 39.125vw;
     height: 21.438vw;
-    background: var(--color-button-burgundy);
+    background: var(--color-burgundy);
     border-radius: 50% 50% 0 0 / 100% 100% 0 0;
 }
 
@@ -555,7 +555,7 @@ a:focus-visible, button:focus-visible {
 .evidence h2 {
     font-size: var(--font-size-h2-sm);
     line-height: 1.2;
-    color: var(--color-vinho);
+    color: var(--color-burgundy);
 }
 
 .evidence text {
@@ -571,7 +571,7 @@ a:focus-visible, button:focus-visible {
     align-items: center;
     gap: 1.062vw;
     margin-top: 0.5vw;
-    color: var(--color-vinho);
+    color: var(--color-burgundy);
     font-family: var(--font-body);
     font-size: var(--font-size-caption);
 }
@@ -608,7 +608,7 @@ a:focus-visible, button:focus-visible {
     max-width: 76.875vw;
     margin: 1.875vw auto 0;
     padding: 3.875vw 3.25vw 3.25vw 4.25vw;
-    border: 1px solid var(--color-vinho);
+    border: 1px solid var(--color-burgundy);
     border-radius: 2.25vw;
 }
 
@@ -621,7 +621,7 @@ a:focus-visible, button:focus-visible {
 
 .restaurant h2 {
     padding-top: 0.375vw;
-    color: var(--color-vinho);
+    color: var(--color-burgundy);
 }
 
 .restaurant-text p {
@@ -691,7 +691,7 @@ a:focus-visible, button:focus-visible {
     flex-direction: column;
     padding: 0.875vw 1.25vw 1.125vw 2.375vw;
     font-family: var(--font-body);
-    color: var(--color-vinho);
+    color: var(--color-burgundy);
 }
 
 .reserve-label {
@@ -749,7 +749,7 @@ a:focus-visible, button:focus-visible {
 
 .perk i, .perk svg {
     font-size: 1.4vw;
-    color: var(--color-vinho);
+    color: var(--color-burgundy);
 }
 
 .btn-reserve-banner {
@@ -758,7 +758,7 @@ a:focus-visible, button:focus-visible {
     display: flex;
     align-items: center;
     border-radius: 0.75vw;
-    background: var(--color-button-burgundy);
+    background: var(--color-burgundy);
     color: var(--color-secondary-cream);
     font-family: var(--font-title);
     font-size: var(--font-size-button-md);
@@ -783,7 +783,7 @@ a:focus-visible, button:focus-visible {
     gap: 1.25vw;
     height: 6.75vw;
     padding-right: 2.25vw;
-    color: var(--color-vinho);
+    color: var(--color-burgundy);
 }
 
 .stat:not(:last-child) {
@@ -826,7 +826,7 @@ a:focus-visible, button:focus-visible {
 
 /* ========== footer =========== */
 footer {
-    background-color: var(--color-background-coffe);
+    background-color: var(--color-background-coffee);
     padding: 3.359vw 0 0.781vw;
 }
 
