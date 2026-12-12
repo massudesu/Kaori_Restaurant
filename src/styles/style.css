@@ -174,7 +174,7 @@ a:focus-visible, button:focus-visible {
     height: 1.719vw;
 }
 
-.btn-reserve i {
+.btn-reserve i, .btn-reserve svg {
     font-size: 1.719vw;
 }
 
@@ -360,8 +360,8 @@ a:focus-visible, button:focus-visible {
     height: 4.062vw;
 }
 
-.utils-card i {
-    font-size: 3.5vw;
+.utils-card i, .utils-card svg {
+    font-size: 4.062vw;
     line-height: 1;
     color: var(--color-vinho);
 }
@@ -594,7 +594,7 @@ a:focus-visible, button:focus-visible {
     height: 1.438vw;
 }
 
-.note i {
+.note i, .note svg {
     font-size: 1.375vw;
 }
 
@@ -747,7 +747,7 @@ a:focus-visible, button:focus-visible {
     white-space: nowrap;
 }
 
-.perk i {
+.perk i, .perk svg {
     font-size: 1.4vw;
     color: var(--color-vinho);
 }
@@ -796,7 +796,7 @@ a:focus-visible, button:focus-visible {
     width: auto;
 }
 
-.stat i {
+.stat i, .stat svg {
     flex: none;
     width: 5vw;
     font-size: 4vw;
@@ -889,7 +889,7 @@ footer {
     flex: none;
 }
 
-.footer-contact i {
+.footer-contact i, .footer-contact svg {
     width: 1.875vw;
     font-size: 1.875vw;
     line-height: 1;
@@ -925,7 +925,7 @@ footer {
     margin-top: 2px;
 }
 
-.footer-hours-row i {
+.footer-hours-row i, .footer-hours-row svg {
     width: 2.422vw;
     font-size: 2.2vw;
     line-height: 1;
@@ -972,7 +972,7 @@ footer {
     flex: none;
 }
 
-.footer-nav i {
+.footer-nav i, .footer-nav svg {
     width: 1.875vw;
     font-size: 1.6vw;
     line-height: 1;
