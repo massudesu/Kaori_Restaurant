@@ -144,6 +144,10 @@ a:focus-visible, button:focus-visible {
     height: 1.719vw;
 }
 
+.btn-reserve i {
+    font-size: 1.719vw;
+}
+
 /* ---------- linha dourada inferior ---------- */
 .header-line {
     position: absolute;
@@ -265,7 +269,7 @@ cap, text {
 
 /* ========== hero =========== */
 .hero {
-    background: url("../assets/images/img-hero.svg") center / cover no-repeat;
+    background: url("../assets/images/img-hero.webp") center / cover no-repeat;
     height: 42.188vw;
     display: flex;
     align-items: flex-end;
@@ -359,6 +363,12 @@ cap, text {
     height: 4.062vw;
 }
 
+.utils-card i {
+    font-size: 3.5vw;
+    line-height: 1;
+    color: var(--color-vinho);
+}
+
 .utils-card p {
     font-family: var(--font-title);
     font-size: var(--font-size-h4);
@@ -450,6 +460,7 @@ cap, text {
 .dishes-card img {
     width: 100%;
     height: auto;
+    border-radius: 1.562vw;
 }
 
 .dishes-card cap {
@@ -586,6 +597,10 @@ cap, text {
     height: 1.438vw;
 }
 
+.note i {
+    font-size: 1.375vw;
+}
+
 .note span {
     margin-left: 0.875vw;
 }
@@ -624,6 +639,7 @@ cap, text {
 .restaurant-main {
     width: 29.312vw;
     height: auto;
+    border-radius: 1.562vw;
 }
 
 .restaurant-galery {
@@ -637,6 +653,7 @@ cap, text {
     width: 21.953vw;
     height: auto;
     flex: 0 1 auto;
+    border-radius: 1.562vw;
 }
 
 .twig-line:first-child {
@@ -733,6 +750,11 @@ cap, text {
     white-space: nowrap;
 }
 
+.perk i {
+    font-size: 1.4vw;
+    color: var(--color-vinho);
+}
+
 .btn-reservar-banner {
     padding: 0 2.375vw;
     height: 2.688vw;
@@ -775,6 +797,15 @@ cap, text {
     flex: none;
     height: 5vw;
     width: auto;
+}
+
+.stat i {
+    flex: none;
+    width: 5vw;
+    font-size: 4vw;
+    line-height: 1;
+    text-align: center;
+    color: var(--color-black);
 }
 
 .stat strong {
@@ -861,6 +892,14 @@ footer {
     flex: none;
 }
 
+.footer-contact i {
+    width: 1.875vw;
+    font-size: 1.875vw;
+    line-height: 1;
+    text-align: center;
+    flex: none;
+}
+
 
 .footer-hours h3,
 .footer-nav h3 {
@@ -885,6 +924,15 @@ footer {
 .footer-hours-row img {
     width: 2.422vw;
     height: 2.422vw;
+    flex: none;
+    margin-top: 2px;
+}
+
+.footer-hours-row i {
+    width: 2.422vw;
+    font-size: 2.2vw;
+    line-height: 1;
+    text-align: center;
     flex: none;
     margin-top: 2px;
 }
@@ -924,5 +972,13 @@ footer {
 .footer-nav img {
     width: 1.875vw;
     height: 1.875vw;
+    flex: none;
+}
+
+.footer-nav i {
+    width: 1.875vw;
+    font-size: 1.6vw;
+    line-height: 1;
+    text-align: center;
     flex: none;
 }
