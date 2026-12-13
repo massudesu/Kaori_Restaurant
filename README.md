@@ -16,7 +16,7 @@ The site is in Brazilian Portuguese (`pt-BR`) and presents the restaurant, its m
 - Statistics: 5 years, 10k regular customers, 3 locations, 4.8 rating
 - Footer with navigation, contact, opening hours, and social links
 - Responsive layout for desktop, tablet, and mobile (breakpoints at 1024px, 768px, and 480px)
-- SEO and sharing meta tags (description, Open Graph, Twitter Card) and a favicon
+- SEO and sharing meta tags (description and Open Graph) and a favicon
 - Semantic HTML (`header`, `nav`, `main`, `figure`/`figcaption`, `blockquote`, `address`, `footer`) and accessibility details such as `aria-label`, visible focus, and lazy-loaded images
 
 ## Tech stack
