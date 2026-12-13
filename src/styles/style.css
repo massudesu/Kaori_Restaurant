@@ -457,10 +457,31 @@ a:focus-visible, button:focus-visible {
 }
 
 .dishes-card figcaption {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35vw;
     margin-top: 1.25vw;
     font-family: var(--font-body);
     font-size: var(--font-size-caption);
     color: var(--color-black);
+}
+
+.dishes-card figcaption strong {
+    font-family: var(--font-title);
+    font-size: 1.406vw;
+    font-weight: 600;
+    color: var(--color-burgundy);
+}
+
+.dish-description {
+    font-size: var(--font-size-xs);
+    line-height: 1.45;
+    color: var(--color-text-brown);
+}
+
+.dish-price {
+    font-weight: 700;
+    color: var(--color-burgundy);
 }
 
 .title-twig {
