@@ -69,12 +69,14 @@ Performance and quality scores measured with Lighthouse, before and after the op
 
 ### Before
 
-<!-- Add the Lighthouse "before" screenshot here -->
+<img width="437" height="397" alt="image" src="https://github.com/user-attachments/assets/4120d8a2-439f-4f73-9d0d-2671d185dd50" />
+
 
 ### After
 
-<!-- Add the Lighthouse "after" screenshot here -->
+<img width="515" height="394" alt="image" src="https://github.com/user-attachments/assets/ff9ffc3a-6233-49b4-9b16-0978176830d2" />
+
 
 ## Author
 
-Nicolas Massuda — Systems Development student at SENAI.
+Nicolas Massuda 
