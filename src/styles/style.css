@@ -692,7 +692,7 @@ a:focus-visible, button:focus-visible {
     z-index: -2;
 }
 
-/* ========== reserv =========== */
+/* ========== reserve =========== */
 .reserve {
     display: grid;
     grid-template-columns: 32.75vw 1fr;
@@ -1006,9 +1006,9 @@ footer {
     text-align: center;
     flex: none;
 }
-/* ========== responsividade =========== */
-/* Fontes com tamanho mínimo legível em telas menores,
-   sem alterar as variáveis de global.css. */
+
+/* ========== responsivity =========== */
+
 @media (max-width: 1024px) {
     h2 {
         font-size: clamp(2rem, 6vw, 3.4rem);
