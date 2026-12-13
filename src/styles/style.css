@@ -893,17 +893,19 @@ footer {
 .footer-contact {
     display: flex;
     flex-direction: column;
-    gap: 5vw;
+    gap: 2.344vw;
     padding-top: 0.859vw;
     font-style: normal;
 }
 
-.footer-contact a {
+.footer-contact a,
+.footer-address {
     display: flex;
     align-items: center;
     gap: 0.938vw;
     font-family: var(--font-body);
     font-size: var(--font-size-body);
+    line-height: 1.2;
     color: var(--color-text-cream);
     white-space: nowrap;
 }
@@ -1283,7 +1285,7 @@ footer {
         gap: 1.25rem;
     }
 
-    .footer-contact a, .footer-nav a {
+    .footer-contact a, .footer-address, .footer-nav a {
         font-size: 1.05rem;
     }
 
