@@ -450,6 +450,11 @@ a:focus-visible, button:focus-visible {
     text-align: left;
 }
 
+.dishes-card {
+    display: flex;
+    flex-direction: column;
+}
+
 .dishes-card img {
     width: 100%;
     height: auto;
@@ -457,6 +462,7 @@ a:focus-visible, button:focus-visible {
 }
 
 .dishes-card figcaption {
+    flex: 1;
     display: flex;
     flex-direction: column;
     gap: 0.35vw;
@@ -474,12 +480,14 @@ a:focus-visible, button:focus-visible {
 }
 
 .dish-description {
+    min-height: 2.9em;
     font-size: var(--font-size-xs);
     line-height: 1.45;
     color: var(--color-text-brown);
 }
 
 .dish-price {
+    margin-top: auto;
     font-weight: 700;
     color: var(--color-burgundy);
 }
@@ -550,13 +558,13 @@ a:focus-visible, button:focus-visible {
 }
 
 .twig-chef {
-    left: 0;
+    left: -10vw;
     top: -5.781vw;
     width: 14vw;
 }
 
 .twig-cream {
-    right: -2.344vw;
+    right: -10vw;
     top: -3.906vw;
     width: 13vw;
     transform: rotate(-35deg);
