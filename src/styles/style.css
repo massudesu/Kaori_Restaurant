@@ -27,10 +27,6 @@ h2 {
     color: var(--color-black);
 }
 
-cap, text {
-    display: block;
-}
-
 /* ---------- header ---------- */
 .site-header {
     position: fixed;
@@ -460,7 +456,7 @@ a:focus-visible, button:focus-visible {
     border-radius: 1.562vw;
 }
 
-.dishes-card cap {
+.dishes-card figcaption {
     margin-top: 1.25vw;
     font-family: var(--font-body);
     font-size: var(--font-size-caption);
@@ -558,7 +554,7 @@ a:focus-visible, button:focus-visible {
     color: var(--color-burgundy);
 }
 
-.evidence text {
+.evidence blockquote {
     margin-top: 1.25vw;
     font-family: var(--font-body);
     font-size: var(--font-size-caption);
